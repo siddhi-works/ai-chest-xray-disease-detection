@@ -52,7 +52,7 @@ dataset/
 ---
 
 ## Results
-- Accuracy: ~88–92%  
+- Accuracy: 92%  
 - Evaluation Metrics:  
   - Precision  
   - Recall  
